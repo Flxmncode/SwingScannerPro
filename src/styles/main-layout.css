@@ -1,0 +1,63 @@
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  background: #0b1120;
+  color: #ffffff;
+}
+
+.sidebar {
+  width: 260px;
+  background: #080d18;
+  border-right: 1px solid #1f2937;
+  padding: 24px;
+}
+
+.sidebar h2 {
+  margin-bottom: 32px;
+}
+
+.sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sidebar a {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+}
+
+.topbar {
+  height: 72px;
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.topbar h1 {
+  font-size: 22px;
+}
+
+.topbar input {
+  width: 360px;
+  height: 42px;
+  border-radius: 12px;
+  border: 1px solid #263244;
+  background: #0b1220;
+  color: white;
+  padding: 0 14px;
+  outline: none;
+}
+
+.content {
+  margin-top: 24px;
+}
